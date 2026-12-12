@@ -138,7 +138,7 @@ function VpsOverlay({ open, onClose }: { open: SourceId | null; onClose: () => v
           <motion.div
             // A fixed height rather than sizing to content: the panel's own root is h-full with
             // its own scrolling container list, so it needs a parent with a height to fill.
-            className="relative flex h-[min(64rem,100%)] w-[min(100rem,96vw)] flex-col overflow-hidden rounded-[10px] border border-subtle shadow-2xl"
+            className="relative flex h-[min(64rem,100%)] w-[min(100rem,96vw)] flex-col overflow-hidden rounded-[8px] border border-subtle shadow-2xl"
             style={{ background: "var(--bg-card)" }}
             initial={{ scale: 0.96, opacity: 0, y: 10 }}
             animate={{ scale: 1, opacity: 1, y: 0 }}
