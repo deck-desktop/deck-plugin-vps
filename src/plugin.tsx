@@ -297,3 +297,9 @@ ssh vps 'sh ${stack}/install.sh ${host}${instance === "deck" ? "" : ` --instance
     </div>
   );
 }
+
+// A pane as well as the footer's overlay, so the + offers it, on the phone too.
+export const PaneView = () => <div className="h-full p-6"><ServersPanel initial="vps" /></div>;
+
+// Its tab on Deck's phone app: the host, its containers and their logs, drawn for a phone (mobile/Mobile.tsx).
+export { Mobile } from "./mobile/Mobile";
